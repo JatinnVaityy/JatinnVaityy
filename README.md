@@ -20,7 +20,6 @@
 - 🌐 Developing and customizing **WordPress** websites
 - 🐧 Managing **Linux servers** with **Nginx** as web server and reverse proxy
 - 🐳 Containerizing apps with **Docker**
-- ☁️ Deploying and hosting on **AWS**
 - ⚙️ Automating build and deployment with **Jenkins** CI/CD and **GitHub**
 - 🎯 Dedicated to building robust, scalable and maintainable solutions
 - 📫 Reach me at **vaityjatin13@gmail.com**
