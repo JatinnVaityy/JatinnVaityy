@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Jatin Vaity</h1>
-<h3 align="center">Full Stack PERN Developer | WordPress & DevOps Enthusiast</h3>
+<h3 align="center">Full Stack PERN Developer | DevOps Enthusiast</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=00A8E8&center=true&vCenter=true&width=700&height=50&lines=Building+scalable+PERN+stack+applications;Deploying+with+Docker%2C+Nginx+%26+Jenkins;Delivering+impactful+web+solutions" alt="Typing SVG" />
@@ -15,8 +15,6 @@
 ---
 
 ## 👨‍💻 About Me
-
-I'm a final-year **Electronics & Telecommunication Engineering** student at **Vivekanand Education Society's Institute of Technology (VESIT), Mumbai**, focused on software: building full stack web apps and deploying them reliably on Linux servers.
 
 - 🔭 Building web applications with the **PERN stack** (PostgreSQL, Express, React, Node.js)
 - 🌐 Developing and customizing **WordPress** websites
@@ -64,8 +62,6 @@ I'm a final-year **Electronics & Telecommunication Engineering** student at **Vi
 
 ---
 
-
-
 ## 📊 GitHub Stats
 
 <p align="center">
@@ -81,6 +77,6 @@ I'm a final-year **Electronics & Telecommunication Engineering** student at **Vi
 
 ## 🤝 Let's Connect
 
-I'm open to **internships, full-time roles and collaborations** in full stack development and DevOps. If you have an interesting idea, feel free to reach out.
+I'm open to **full-time roles and collaborations** in full stack development and DevOps. If you have an interesting idea, feel free to reach out.
 
 <p align="center"><i>“Think like an engineer. Build like a developer. Innovate like a leader.”</i></p>
